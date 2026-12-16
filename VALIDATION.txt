@@ -36,3 +36,30 @@ V1.5 候选 Windows x64 成品验收
 - 在 Windows x64 Python 3.11 环境安装 requirements-visual.txt，执行 python -X utf8 -m unittest discover -s tests -q 及 python -m pip check。
 - 用 tests/http_fixture.py 启动回环测试站，使用独立 SQLite 与 --local-demo 验证，操作步骤及构建命令见 README.md。
 - 候选包实跑驱动为 tests/verify_windows_release.py，需要独立的 pywinauto 和 Pillow 环境。运行时传入实际 ZIP 路径及证据输出目录。
+
+V1.5.0 Windows x64 分发候选复验 — 2026-12-16（Asia/Shanghai）
+
+- 构建提交 9bde16dff9e95949ab83f3c566d814d2991c6886，基于 ef262f5。Windows 11 家庭版 x64 Build 26300，Python 3.11.9，PySide6 Essentials / Addons、Shiboken 和 Qt 6.12.1，PySide6-WebEngine wheel 6.12.1.140，原生 Qt WebEngine 6.140.0，Chromium 140.0.7339.264，PyInstaller 6.20.0，hooks-contrib 2026.11。pip check 通过，EXE 未签名。
+- QtGui hook 原先收集 platforminputcontexts 的全部插件，旧包 qtvirtualkeyboardplugin.dll 的普通 PE 导入表引用了 Qt6VirtualKeyboard.dll。独立构建 hook 在传递依赖分析前过滤该插件，保留 Windows 原生平台插件。新目录及 ZIP 中没有 Virtual Keyboard 二进制或运行资源；归档门禁复现并拒绝了仍带该组件的旧构建。
+- 旧构建清单从宿主工具 PATH 引入了 UCRT/API-set 副本。新构建隔离搜索路径，依赖 Windows 10/11 系统提供的 UCRT 及 API-set。89 个 PE 文件的普通与延迟导入在包内、系统和 Windows API-set 范围中核对通过，未发现缺失项。
+- ZIP 由 164,098,408 字节（156.50 MiB）减为 162,891,620 字节（155.35 MiB），解压由 401,221,019 字节减为 398,429,432 字节，文件由 363 减为 323。排除 45 个运行文件，增加 5 份许可文本。原包哈希复核一致。新包归档完整性、定向隐私检查和校验侧车核对通过。
+- 新包 SHA-256 fb3c65d91ef15d53c9786f5b9463c553537749a9b410e14c44eafe5f79b2c715。
+
+真实成品验收
+- 从项目外的中文目录运行同一 SHA-256 的实际解压 EXE。Windows 144 DPI（150%），正常窗 1785×1080 像素，窄窗 1020×763 像素。启动、正常退出、重启历史、独立 v2 备份升级、v3 完整性均通过。
+- 成品驱动经键盘事件输入并保存「可视化采集」。同一候选包的独立 IME 探针使用已安装的 zh-CN 系统输入法，按 ASCII 键 ceshi 和空格，实际合成「测试」并从 SQLite 读回。
+- 设计器选取、匹配验证、回填及 WebEngine 辅助进程释放通过。样例 3 个容器、3 行。自定义抓取 2 页、6 条，GUI 导出的 UTF-8 BOM CSV 与数据库逐条一致。BFS/DFS 均成功 6 页、各保存 2 篇文章和 1 条 PDF 链接，实际访问顺序分别为 A-B-C-D-E-F、A-B-D-E-C-F。回放、运行对比、停止后保留 1 条记录以及退出后 WebEngine 进程为 0 均通过。
+- 成品工作流、原生拼音复测均以退出码 0 完成。真实截图及 verification.json、ime-verification.json 存放在本地 .runtime/v15-candidate/evidence/。生产源码和夹具未改，未重复 106 项源码回归。干净 Windows、无参数首启及该成品在 100% 缩放下的显示待验收。
+
+实际构建和验证命令（$py 为固定依赖构建环境，$driver 是装有 pywinauto 和 Pillow 的独立 Python 3.11）
+& $py -m pip check
+& $py -X utf8 release/build_windows.py .runtime/v15-candidate/build-2
+& $py -X utf8 release/export_zip.py .runtime/v15-candidate/build-2/dist/SpiderLab .runtime/v15-candidate/publish
+Get-FileHash .runtime/v15-candidate/publish/SpiderLab-1.5.0-windows-x64.zip -Algorithm SHA256
+& $driver -X utf8 tests/verify_windows_release.py .runtime/v15-candidate/publish/SpiderLab-1.5.0-windows-x64.zip .runtime/v15-candidate/evidence
+& $driver -B -X utf8 .runtime/v15-candidate/ime_probe.py .runtime/v15-candidate/publish/SpiderLab-1.5.0-windows-x64.zip .runtime/v15-candidate/evidence
+
+第三方许可复核
+- 按实际 Qt 模块与 Qt 官方 GPL-only 清单核对，保留 Qt/PySide6 LGPL v3、GPL v3、Chromium 顶层与组件索引、LGPL v2.1、wheel 自带文本和 SPDX。声明涵盖 Qt 共享库的可替换性及为调试修改而进行逆向工程的权利。修正了 Qt WebEngine 6.140.0 对应源码地址，Qt WebEngine 和 PySide6 的精确版本源码下载端点已用 HEAD 验证。
+- Mesa 11.2.2 的 Qt 官方历史 x64 预编译 DLL 与 wheel 的 DLL 在忽略 PE 校验和与签名区后哈希相同。补入 Mesa、LLVM、Expat 2.6.0、zlib 1.3.1 和 XZ 5.2.5 许可原文，保留 CPython、OpenSSL、PyInstaller bootloader 例外及 Python wheels 的声明，列出 certifi MPL 2.0 的对应源码位置。
+- 公开前仍需确认长期提供对应源码与构建材料的方式、Chromium 逐组件声明覆盖，以及实际 MSVC DLL 在 Microsoft 适用条款下的再分发权。原创代码授权由项目所有者决定。本机技术验收通过，正式公开分发待审查。
