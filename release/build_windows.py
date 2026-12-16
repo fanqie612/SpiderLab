@@ -38,6 +38,10 @@ def main() -> None:
     write_icon(assets / "SpiderLab.ico")
     shutil.copy2(ROOT / "release" / "version.txt", assets / "version.txt")
     env = {**os.environ, "SPIDERLAB_BUILD_ASSETS": str(assets)}
+    # Limit PE dependency resolution to the build environment and Windows.
+    system = Path(env["SYSTEMROOT"])
+    env["PATH"] = os.pathsep.join(map(str, (Path(sys.executable).parent, Path(sys.base_prefix),
+                                          system / "System32", system)))
     subprocess.run([
         sys.executable, "-m", "PyInstaller", "--log-level", "WARN",
         "--workpath", str(build / "work"), "--distpath", str(build / "dist"),

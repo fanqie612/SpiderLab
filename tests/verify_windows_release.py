@@ -157,7 +157,10 @@ def program_close(process):
 def task_form(process, main, name, seed, *, depth="3", pages="12", custom=False, dfs=False):
     click(main, key="newTask")
     form = window(process.pid, "新建任务")
-    edit(form, "name", name)
+    name_field = control(form, key="name", kind="Edit")
+    name_field.click_input()
+    keyboard.send_keys(name, with_spaces=True, vk_packet=True)
+    wait(lambda: name_field.get_value() == name, "键盘输入任务名称")
     edit(form, "seed_url", seed)
     edit(form, "max_depth", depth)
     edit(form, "max_pages", pages)
@@ -295,6 +298,9 @@ def exercise(program, working, evidence):
             assert Path(dll).resolve().is_relative_to(program)
             facts["bundled_python"] = str(Path(dll).relative_to(program)).replace(chr(92), "/")
             print("First launch: schema 3, Python DLL from package", flush=True)
+            facts["main_window_dpi"] = ctypes.windll.user32.GetDpiForWindow(main.handle)
+            assert facts["main_window_dpi"] >= 96
+            facts["main_window_width_px"] = main.rectangle().width()
             image(main, evidence, "exe-first-launch")
             caption = "可视化采集"
             editor = task_form(process, main, caption, server.origin + "/catalog", depth="1", pages="2", custom=True)
@@ -302,6 +308,7 @@ def exercise(program, working, evidence):
             print("Designer applied", flush=True)
             wait(lambda: not helpers(program), "释放快照辅助进程")
             task = save_task(process, editor, db, caption)
+            facts["chinese_keyboard_text_saved"] = caption
             run = start_run(main, db, task, caption)
             assert end_run(db, run, "MAX_PAGES")[0] == "COMPLETED"
             custom_rows = result_rows(db, run)
@@ -396,6 +403,7 @@ def exercise(program, working, evidence):
             native_main.move_window(width=1020, height=820, repaint=True)
             click(main, key="nav_tasks")
             assert control(main, key="tasksTable").rectangle().width() < 1000
+            facts["narrow_window_width_px"] = main.rectangle().width()
             image(main, evidence, "exe-narrow")
         finally:
             program_close(process)

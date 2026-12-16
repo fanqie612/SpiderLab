@@ -1,7 +1,7 @@
 SpiderLab 1.5.0 · Windows x64
 
 把压缩包完整解压到有写权限的文件夹，双击 SpiderLab.exe。请保留同一目录下的 _internal。
-应用包含运行所需的 Python、Qt 和 WebEngine。请通过 Windows 打开解压后的程序。
+应用适用于 Windows 10/11 x64，随包提供 Python、Qt 和 Qt WebEngine。
 
 首次运行会在当前 Windows 用户的本地应用数据目录中建立数据库。
 「基础设置」显示实际路径。若已使用过 SpiderLab，程序沿用当前用户的数据库设置。
@@ -16,4 +16,4 @@ SpiderLab 1.5.0 · Windows x64
     .\SpiderLab.exe --db "D:\测试资料\spiderlab.sqlite3"
 请先为测试保留独立路径。正式访问须遵守目标站点的 Robots 规则及许可。
 
-组件许可与来源见 licenses。版本说明与使用说明随包附带。
+本程序使用 Qt 与 Qt WebEngine，相关 Qt 组件适用 LGPL v3。组件声明与对应源码获取方式见 licenses/THIRD_PARTY.txt。

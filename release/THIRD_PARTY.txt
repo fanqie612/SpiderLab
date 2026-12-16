@@ -1,30 +1,83 @@
-SpiderLab 1.5.0 · Third-party notices
+SpiderLab 1.5.0 Windows x64 candidate · Third-party notices
 
-Qt for Python / PySide6 and Shiboken 6.12.1, and the PySide6-WebEngine 6.12.1.140 wheel.
-The wheel metadata lists LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only.
-This distribution uses the LGPL option for the Qt components. The shared
-libraries and Python extension modules are shipped separately from the program.
-For inspection, modification and replacement, retain the directory layout and use ABI-compatible builds.
-The Chromium portion has separate component licenses. Runtime Chromium version: 140.0.7339.264.
+Qt and Qt for Python
+-------------------
+This program uses Qt 6.12.1 and the Qt-specific portions of Qt WebEngine
+6.140.0 under LGPL version 3. Qt is copyright The Qt Company Ltd. and
+other contributors. The Qt for Python bindings and Shiboken are 6.12.1.
+The official PySide6-WebEngine wheel is 6.12.1.140. Its version identifies
+the binding release and not the native WebEngine release.
 
-Qt and Qt for Python corresponding source archives:
+The shipped Qt libraries include Core, GUI, Widgets, Network, OpenGL,
+PrintSupport, QML and Qt Quick runtime libraries, Positioning, Serial Port,
+SVG and WebChannel. Qt platform, image, networking and other supporting
+plugins accompany the libraries. Qt Virtual Keyboard is excluded. The
+Qt attribution index and the wheel SPDX manifests identify upstream and
+third-party components. A wheel manifest can describe more than the files
+collected into this archive.
+
+The Qt shared DLLs and PySide6 extension modules are separate from the
+SpiderLab executable. Keep the directory layout to load interface-compatible
+replacements. The LGPL permits modifying the covered libraries and reverse
+engineering the combined program to debug those modifications. This notice
+does not restrict those rights. See LGPL-3.0.txt and GPL-3.0.txt. For an
+online binary release, make the exact corresponding source, including build
+scripts and applicable changes, available to recipients at no extra charge.
+The publisher is responsible for ensuring continued availability. These
+upstream locations identify the releases used for this candidate:
+
+Qt 6.12.1 submodules and build sources:
 https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/
+Qt for Python / Shiboken 6.12.1:
 https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.12.1-src/pyside-setup-everywhere-src-6.12.1.tar.xz
-Qt WebEngine licensing and Chromium sources and notices:
+PySide6-WebEngine 6.12.1.140 wheel and provenance:
+https://pypi.org/project/PySide6-WebEngine/6.12.1.140/
+Qt WebEngine 6.140.0 source archive, including its Chromium source tree:
+https://download.qt.io/official_releases/qtwebengine/6.140/6.140.0/src/qtwebengine-everywhere-src-6.140.0.tar.xz
+Qt licenses, Qt WebEngine and Chromium component attributions:
+https://doc.qt.io/qt-6/licensing.html
 https://doc.qt.io/qt-6/qtwebengine-licensing.html
 https://doc.qt.io/qt-6/qtwebengine-3rdparty-chromium-global.html
 https://doc.qt.io/qt-6/licenses-used-in-qt.html
-Qt WebEngine 6.140.0 corresponding source:
-https://download.qt.io/archive/qtwebengine/6.140/6.140.0/qtwebengine-everywhere-src-6.140.0.tar.xz
-The local Qt attribution index links to component notices. The installed Qt
-wheels' runtime SPDX JSON files are preserved in their respective subdirectories.
 
-CPython 3.11.9 license and third-party notices are in Python-LICENSE.txt.
+Chromium and the software OpenGL fallback
+----------------------------------------
+Qt WebEngine incorporates Chromium 140.0.7339.264 with Qt's integration
+changes. Chromium-BSD.txt is the top-level Chromium notice. The component
+notices and source terms, including LGPL 2.1 for applicable components,
+also apply. The upstream archives and SPDX files identify the individual
+licenses. LGPL-2.1.txt is included.
+
+Qt's opengl32sw.dll is the Mesa 11.2.2 llvmpipe fallback, which includes
+LLVM. See Mesa-llvmpipe.txt and LLVM-3.6.txt for their copyright and terms.
+https://doc.qt.io/qt-6.12/qt-attribution-llvmpipe.html
+https://archive.mesa3d.org/older-versions/11.x/11.2.2/mesa-11.2.2.tar.xz
+https://releases.llvm.org/3.6.2/
+https://download.qt.io/development_releases/prebuilt/llvmpipe/windows/
+
+Python, certificates and Windows runtime
+----------------------------------------
+CPython 3.11.9 and its bundled component notices are in Python-LICENSE.txt.
+CPython's Windows build registration identifies the exact external sources,
+including OpenSSL 3.0.13, SQLite 3.45.1 and libffi 3.4.4. Separate license
+texts are included for OpenSSL 3.0.13, Expat 2.6.0, zlib 1.3.1 and XZ 5.2.5.
+SQLite is in the public domain.
 https://www.python.org/downloads/release/python-3119/
-OpenSSL 3.0.13 is included with CPython; see OpenSSL-3.0.13.txt.
+https://github.com/python/cpython/blob/v3.11.9/PCbuild/get_externals.bat
 https://github.com/openssl/openssl/tree/openssl-3.0.13
-SQLite 3.45.1 is in the public domain. https://sqlite.org/copyright.html
-Microsoft redistributable runtime files retain their vendor notices.
-https://learn.microsoft.com/en-us/cpp/windows/redistributing-visual-cpp-files
-The PyInstaller license with the bootloader exception and the Python
-dependency notices are preserved under their distribution names.
+https://sqlite.org/copyright.html
+
+The Python package notice directories preserve the notices from the pinned
+wheels. Certifi 2026.11.20 ships the public root certificate bundle under
+MPL 2.0. Its source distribution is available with the exact release files.
+https://pypi.org/project/certifi/2026.11.20/#files
+PyInstaller 6.20.0 uses its bootloader exception, included in its notice
+folder. https://pyinstaller.org/en/v6.20.0/license.html
+
+The MSVCP and VCRUNTIME release DLLs originate from Qt for Python wheels
+or the CPython distribution. Microsoft retains their copyright. Any
+redistribution is subject to the applicable Microsoft terms. Windows 10
+and Windows 11 supply the Universal CRT and API-set components, which
+are omitted from this package.
+https://learn.microsoft.com/en-us/visualstudio/releases/2022/redistribution
+https://learn.microsoft.com/en-us/cpp/windows/universal-crt-deployment

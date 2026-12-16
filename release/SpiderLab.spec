@@ -9,6 +9,7 @@ assets = Path(os.environ["SPIDERLAB_BUILD_ASSETS"])
 a = Analysis(
     [str(root / "ui" / "__main__.py")],
     pathex=[str(root)],
+    hookspath=[str(root / "release" / "hooks")],
     datas=[
         (str(root / "schema.sql"), "."),
         (str(root / "database" / "migrate_v2_v3.sql"), "database"),
@@ -22,6 +23,13 @@ a = Analysis(
         "PySide6.QtWebEngineQuick",
     ],
 )
+# Windows 10 and 11 supply these system components. Do not ship app-local
+# copies discovered on the build host's DLL search path.
+a.binaries = [
+    entry for entry in a.binaries
+    if entry[0].lower() != "ucrtbase.dll"
+    and not entry[0].lower().startswith(("api-ms-win-core-", "api-ms-win-crt-"))
+]
 a.datas = [
     entry for entry in a.datas
     if not (Path(entry[0]).name.startswith(("qtwebengine_", "v8_context_snapshot"))

@@ -67,6 +67,8 @@ def archive(bundle: Path, target: Path) -> None:
     forbidden = {".git", ".venv", "__pycache__", "tests", "evidence"}
     for item in files:
         relative = item.relative_to(bundle)
+        if relative.parts[0] == "_internal" and "virtualkeyboard" in relative.as_posix().casefold():
+            raise RuntimeError(f"构建意外包含 Qt Virtual Keyboard 组件 {relative}")
         if relative.as_posix() == "_internal/certifi/cacert.pem":
             continue  # Public certificate authorities, not credentials.
         if (forbidden.intersection(relative.parts) or item.name.lower() == ".env"

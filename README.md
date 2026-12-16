@@ -106,6 +106,6 @@ flowchart LR
 - 本机 Windows 11 x64 实测覆盖 150% 缩放下的正常和窄窗口。当前 EXE 未签名。干净 Windows、无参数首次启动及发布包 100% 缩放待验证。
 - 仅采集有权访问和使用的数据，遵守站点条款、`robots.txt` 和适用频率限制。转发或公开采集结果前，另行核对内容授权。练习可使用内置回环站点或公开练习站。 [Web Scraping Sandbox](https://toscrape.com/)
 
-本机候选包包含 Qt Virtual Keyboard 的可选输入插件及其动态库，公开分发前仍需核对该模块的授权。 [Qt 官方许可说明](https://doc.qt.io/qt-6/licensing.html)
+当前候选包的构建已排除 Qt Virtual Keyboard，保留 Windows 原生输入及 Qt WebEngine 依赖。正式发布仍需确认对应源码的提供方式和分发授权。 [Qt 官方许可说明](https://doc.qt.io/qt-6/licensing.html)
 
 第三方组件许可与对应来源见 [发行组件声明](release/THIRD_PARTY.txt)。项目原创代码的发布授权待确认。
