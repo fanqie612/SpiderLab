@@ -1,22 +1,20 @@
-# SpiderLab v1.5.0 — Windows x64 免安装版
+# SpiderLab v1.5.0 · 源码版
 
-候选版本将任务管理、静态网页采集、可视化规则设计器和历史分析打包为 Windows 桌面程序。当前提供源码，Windows 安装包待完成分发审核。
+SpiderLab 是一个 Windows 桌面静态网页采集工具。本版提供在网页快照上点选 CSS 字段、追踪实际访问顺序和将本地结果导出为 CSV 的完整流程。
 
-## 功能
+- 支持快速文章采集、自定义字段及属性、单页多记录与分页规则。
+- 可视化规则设计器提供匹配高亮、重复容器推荐及结构化验证。
+- 支持 BFS / DFS、运行日志、停止与历史查询，访问分析可比较运行和回放请求顺序。
+- 使用本地 SQLite，支持动态列、CSV 导出以及备份并升级 v2 数据库。
 
-- 快速文章采集、自定义 CSS 字段与属性提取、分页链接发现和单页多记录采集。
-- 网页快照点选、匹配高亮、重复容器推荐、结构化验证及规则回填。
-- BFS / DFS、实时运行日志、停止与历史查询、发现关系树和实际访问顺序回放。
-- 本地 SQLite、动态结果列、CSV 导出与 v2 备份升级到独立 v3 副本。
+## 获取和运行
 
-## 下载和启动
+在本 Release 中使用 GitHub 提供的 **Source code (zip)** 或 **Source code (tar.gz)**。源码运行需要 Python 3.11，Windows x64 上可按 README 安装依赖并运行 `python -m ui`。本版仅提供源码。Windows 免安装候选包已通过本机验收，第三方组件的分发条件仍待确认，未作为附件提供。 [源码运行与构建](https://github.com/fanqie612/SpiderLab/blob/v1.5.0/README.md)
 
-完成分发审核且 Release 发布后，在 **Assets** 中选取 `SpiderLab-1.5.0-windows-x64.zip` 及 `SpiderLab-1.5.0-windows-x64.zip.sha256`。可用 PowerShell `Get-FileHash .\SpiderLab-1.5.0-windows-x64.zip -Algorithm SHA256` 核对摘要。完整解压，双击 `SpiderLab.exe`，并保留相邻的 `_internal` 目录。程序自带 Python 和 Qt WebEngine。数据库使用当前用户的应用数据目录或先前选定的位置。
+## 实测与限制
 
-## 已验证与限制
+- 源码沿用 106 项回归通过记录。与本标签运行代码和构建配置一致的 Windows 候选包已在 Windows 11 x64、150% 缩放下验证中文路径、原生拼音、规则设计器、多页采集、CSV、BFS / DFS 对比、重启及数据库持久化。
+- Windows 候选 EXE 未签名。干净 Windows、无参数首启及候选包 100% 缩放待验收。
+- 采集面向公开静态 HTML。动态渲染、登录与验证码不在当前能力范围。请遵守站点的 Robots、访问条款和内容使用许可。 [验收记录](https://github.com/fanqie612/SpiderLab/blob/v1.5.0/VALIDATION.txt)
 
-- 本机 Windows 11 x64，从项目外中文路径运行。验证了 150% 缩放下的正常和窄窗口、两页自定义采集和 CSV、停止、BFS / DFS 回放、数据库备份升级、重启历史与 WebEngine 进程释放。
-- EXE 未签名。干净 Windows、无参数首次启动及发布包 100% 缩放待验收。
-- 采集和设计器使用静态 HTML。动态渲染、登录与验证码不在能力范围。请遵守站点的 Robots、访问条款及数据使用许可。
-
-> 发布前核对附件与最终校验文件，确认公开范围和第三方分发条款后，删除本草稿提示再使用本说明。
+原创代码采用 MIT License。第三方组件沿用各自许可。 [MIT License](https://github.com/fanqie612/SpiderLab/blob/v1.5.0/LICENSE) · [第三方组件声明](https://github.com/fanqie612/SpiderLab/blob/v1.5.0/release/THIRD_PARTY.txt)

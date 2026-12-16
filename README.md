@@ -36,9 +36,9 @@ SpiderLab 是一款本地 Windows 网页采集工具。它适合采集公开目�
 - **运行可追溯**　支持 BFS / DFS、深度和页面上限、停止、实时日志、历史详情。访问分析按实际页面请求事件回放，可比较两次运行的顺序和统计。
 - **本地结果管理**　SQLite 保存任务、运行快照和结果。数据中心按历史快照展示列，支持筛选、分页、全文和 PDF 链接。CSV 使用 UTF-8 BOM 并防护电子表格公式注入。
 
-## Windows x64 免安装版
+## v1.5.0 下载与 Windows x64 构建
 
-当前仓库提供源码。Windows x64 免安装包已通过本机验收，公开分发授权核查仍在进行，GitHub 尚无 Windows 安装包下载。
+[GitHub v1.5.0 Release](https://github.com/fanqie612/SpiderLab/releases/tag/v1.5.0) 提供源码归档。Windows x64 免安装候选包已通过本机验收，第三方分发条件仍待确认，本版本仅提供源码。
 
 取得通过分发审核的程序 ZIP 后，可对照同名 `.zip.sha256` 核对摘要。完整解压后双击 `SpiderLab.exe`。移动程序时请保留相邻的 `_internal`。程序自带 Python 和 Qt WebEngine。数据库位于当前 Windows 用户的应用数据目录或既有自选路径，实际位置可在「基础设置」查看。启动检测到 v2 时可备份并升级到独立 v3 副本。
 
@@ -73,7 +73,7 @@ $buildPy = '.\.runtime\v15-build-env\Scripts\python.exe'
 & $buildPy -X utf8 release/export_zip.py .runtime/v15/build/dist/SpiderLab .runtime/v15/release
 ```
 
-归档脚本生成 Windows ZIP 与校验文件。发布时应将二者作为 Releases 附件。运行流程、测试站、SQL 迁移与构建记录可参阅 [界面流程](UI_FLOW.md)、[设计基准](DESIGN.md) 和 [验收记录](VALIDATION.txt)。
+归档脚本在本地生成 Windows ZIP 与校验文件。运行流程、测试站、SQL 迁移与构建记录可参阅 [界面流程](UI_FLOW.md)、[设计基准](DESIGN.md) 和 [验收记录](VALIDATION.txt)。
 
 ## 架构
 
@@ -98,7 +98,7 @@ flowchart LR
 | V1.5 同站 BFS / DFS 本地实验 | BFS 为 `A–B–C–D–E–F`，DFS 为 `A–B–D–E–C–F`，均成功 6 页、保存 2 条文章及 1 条 PDF 链接。 |
 | V1.5 Windows 包实跑 | 中文路径启动，自定义采集 2 页、6 条，CSV 与 SQLite 逐行核对一致。停止保留已提交结果，重启可查历史。 |
 
-源码回归记录为 V1.4-C 的 106 项通过。V1.5 单独执行了 Windows 成品验收和 `pip check`。[试验过程](VALIDATION.txt) · [Windows 成品机器可读结果](evidence/v1.5/verification.json)
+源码回归记录为 V1.4-C 的 106 项通过。V1.5 Windows 候选包另行完成成品验收与 `pip check`，包括 Windows 原生拼音输入。本次源码发布沿用上述结果。[试验过程](VALIDATION.txt) · [Windows 成品机器可读结果](evidence/v1.5/verification.json)
 
 ## 能力边界与合规
 
@@ -108,4 +108,4 @@ flowchart LR
 
 当前候选包的构建已排除 Qt Virtual Keyboard，保留 Windows 原生输入及 Qt WebEngine 依赖。正式发布仍需确认对应源码的提供方式和分发授权。 [Qt 官方许可说明](https://doc.qt.io/qt-6/licensing.html)
 
-第三方组件许可与对应来源见 [发行组件声明](release/THIRD_PARTY.txt)。项目原创代码的发布授权待确认。
+SpiderLab 原创代码采用 [MIT License](LICENSE)，版权所有者为 `fanqie612`。第三方组件的许可证和对应来源见 [发行组件声明](release/THIRD_PARTY.txt)。
