@@ -1,0 +1,477 @@
+{
+  "fixture": "tests/test_analysis.py comparison_routes",
+  "differing_settings_except_strategy": [],
+  "extra_http_requests_during_analysis": 0,
+  "runs": {
+    "BFS": {
+      "report": {
+        "run_id": 1,
+        "task_id": 1,
+        "status": "COMPLETED",
+        "stats": {
+          "discovered": 8,
+          "attempted": 7,
+          "fetched": 6,
+          "failed": 1,
+          "skipped": 1,
+          "queued": 0,
+          "fetching": 0,
+          "record_rows": 2,
+          "pdf_links": 1
+        },
+        "finish_reason": "QUEUE_EMPTY",
+        "error_message": null,
+        "started_at": "2026-12-06T03:26:44.690Z",
+        "ended_at": "2026-12-06T03:26:51.975Z"
+      },
+      "snapshot": {
+        "task_id": 1,
+        "seed_url": "http://127.0.0.1:55294/A",
+        "strategy": "BFS",
+        "max_depth": 3,
+        "max_pages": 12,
+        "request_interval_ms": 1000,
+        "timeout_ms": 10000,
+        "max_retries": 0,
+        "user_agent": "SpiderLabBot/1.0 (+course project)",
+        "rule_id": null,
+        "rules": {
+          "title_selector": null,
+          "author_selector": null,
+          "summary_selector": null,
+          "keywords_selector": null,
+          "published_selector": null,
+          "fields": [],
+          "record_selector": null,
+          "page_selector": null,
+          "link_selector": null
+        },
+        "max_html_bytes": 5000000
+      },
+      "depth_counts": [
+        {
+          "depth": 0,
+          "discovered": 1,
+          "attempted": 1
+        },
+        {
+          "depth": 1,
+          "discovered": 3,
+          "attempted": 2
+        },
+        {
+          "depth": 2,
+          "discovered": 4,
+          "attempted": 4
+        }
+      ],
+      "nodes": [
+        {
+          "id": 1,
+          "parent_url_id": null,
+          "url": "http://127.0.0.1:55294/A",
+          "final_url": "http://127.0.0.1:55294/A",
+          "depth": 0,
+          "discovery_order": 0,
+          "status": "FETCHED",
+          "attempt_count": 1,
+          "http_status": 200,
+          "error_code": null
+        },
+        {
+          "id": 2,
+          "parent_url_id": 1,
+          "url": "http://127.0.0.1:55294/B",
+          "final_url": "http://127.0.0.1:55294/B",
+          "depth": 1,
+          "discovery_order": 1,
+          "status": "FETCHED",
+          "attempt_count": 1,
+          "http_status": 200,
+          "error_code": null
+        },
+        {
+          "id": 3,
+          "parent_url_id": 1,
+          "url": "http://127.0.0.1:55294/C",
+          "final_url": "http://127.0.0.1:55294/C",
+          "depth": 1,
+          "discovery_order": 2,
+          "status": "FETCHED",
+          "attempt_count": 1,
+          "http_status": 200,
+          "error_code": null
+        },
+        {
+          "id": 4,
+          "parent_url_id": 1,
+          "url": "http://127.0.0.1:55294/secret/page",
+          "final_url": null,
+          "depth": 1,
+          "discovery_order": 3,
+          "status": "SKIPPED",
+          "attempt_count": 0,
+          "http_status": null,
+          "error_code": "ROBOTS_DENIED"
+        },
+        {
+          "id": 5,
+          "parent_url_id": 2,
+          "url": "http://127.0.0.1:55294/D",
+          "final_url": "http://127.0.0.1:55294/D",
+          "depth": 2,
+          "discovery_order": 4,
+          "status": "FETCHED",
+          "attempt_count": 1,
+          "http_status": 200,
+          "error_code": null
+        },
+        {
+          "id": 6,
+          "parent_url_id": 2,
+          "url": "http://127.0.0.1:55294/E",
+          "final_url": "http://127.0.0.1:55294/E",
+          "depth": 2,
+          "discovery_order": 5,
+          "status": "FETCHED",
+          "attempt_count": 1,
+          "http_status": 200,
+          "error_code": null
+        },
+        {
+          "id": 7,
+          "parent_url_id": 2,
+          "url": "http://127.0.0.1:55294/gone",
+          "final_url": null,
+          "depth": 2,
+          "discovery_order": 6,
+          "status": "FAILED",
+          "attempt_count": 1,
+          "http_status": 404,
+          "error_code": "HTTP_CLIENT_ERROR"
+        },
+        {
+          "id": 8,
+          "parent_url_id": 3,
+          "url": "http://127.0.0.1:55294/F",
+          "final_url": "http://127.0.0.1:55294/F",
+          "depth": 2,
+          "discovery_order": 7,
+          "status": "FETCHED",
+          "attempt_count": 1,
+          "http_status": 200,
+          "error_code": null
+        }
+      ],
+      "first_request_order": [
+        {
+          "rank": 1,
+          "url_id": 1,
+          "url": "http://127.0.0.1:55294/A"
+        },
+        {
+          "rank": 2,
+          "url_id": 2,
+          "url": "http://127.0.0.1:55294/B"
+        },
+        {
+          "rank": 3,
+          "url_id": 3,
+          "url": "http://127.0.0.1:55294/C"
+        },
+        {
+          "rank": 4,
+          "url_id": 5,
+          "url": "http://127.0.0.1:55294/D"
+        },
+        {
+          "rank": 5,
+          "url_id": 6,
+          "url": "http://127.0.0.1:55294/E"
+        },
+        {
+          "rank": 6,
+          "url_id": 7,
+          "url": "http://127.0.0.1:55294/gone"
+        },
+        {
+          "rank": 7,
+          "url_id": 8,
+          "url": "http://127.0.0.1:55294/F"
+        }
+      ],
+      "fixture_http_log": [
+        {
+          "path": "/robots.txt",
+          "seconds_since_first": 0.0
+        },
+        {
+          "path": "/A",
+          "seconds_since_first": 1.0319999999992433
+        },
+        {
+          "path": "/B",
+          "seconds_since_first": 2.0469999999986612
+        },
+        {
+          "path": "/C",
+          "seconds_since_first": 3.0939999999991414
+        },
+        {
+          "path": "/D",
+          "seconds_since_first": 4.109999999998763
+        },
+        {
+          "path": "/E",
+          "seconds_since_first": 5.140999999999622
+        },
+        {
+          "path": "/gone",
+          "seconds_since_first": 6.188000000000102
+        },
+        {
+          "path": "/F",
+          "seconds_since_first": 7.20299999999952
+        }
+      ],
+      "seconds": 7.285,
+      "order_source": "requests",
+      "unknown_visit_count": 0
+    },
+    "DFS": {
+      "report": {
+        "run_id": 2,
+        "task_id": 2,
+        "status": "COMPLETED",
+        "stats": {
+          "discovered": 8,
+          "attempted": 7,
+          "fetched": 6,
+          "failed": 1,
+          "skipped": 1,
+          "queued": 0,
+          "fetching": 0,
+          "record_rows": 2,
+          "pdf_links": 1
+        },
+        "finish_reason": "QUEUE_EMPTY",
+        "error_message": null,
+        "started_at": "2026-12-06T03:26:52.041Z",
+        "ended_at": "2026-12-06T03:26:59.385Z"
+      },
+      "snapshot": {
+        "task_id": 2,
+        "seed_url": "http://127.0.0.1:55294/A",
+        "strategy": "DFS",
+        "max_depth": 3,
+        "max_pages": 12,
+        "request_interval_ms": 1000,
+        "timeout_ms": 10000,
+        "max_retries": 0,
+        "user_agent": "SpiderLabBot/1.0 (+course project)",
+        "rule_id": null,
+        "rules": {
+          "title_selector": null,
+          "author_selector": null,
+          "summary_selector": null,
+          "keywords_selector": null,
+          "published_selector": null,
+          "fields": [],
+          "record_selector": null,
+          "page_selector": null,
+          "link_selector": null
+        },
+        "max_html_bytes": 5000000
+      },
+      "depth_counts": [
+        {
+          "depth": 0,
+          "discovered": 1,
+          "attempted": 1
+        },
+        {
+          "depth": 1,
+          "discovered": 3,
+          "attempted": 2
+        },
+        {
+          "depth": 2,
+          "discovered": 4,
+          "attempted": 4
+        }
+      ],
+      "nodes": [
+        {
+          "id": 12,
+          "parent_url_id": null,
+          "url": "http://127.0.0.1:55294/A",
+          "final_url": "http://127.0.0.1:55294/A",
+          "depth": 0,
+          "discovery_order": 0,
+          "status": "FETCHED",
+          "attempt_count": 1,
+          "http_status": 200,
+          "error_code": null
+        },
+        {
+          "id": 13,
+          "parent_url_id": 12,
+          "url": "http://127.0.0.1:55294/secret/page",
+          "final_url": null,
+          "depth": 1,
+          "discovery_order": 1,
+          "status": "SKIPPED",
+          "attempt_count": 0,
+          "http_status": null,
+          "error_code": "ROBOTS_DENIED"
+        },
+        {
+          "id": 14,
+          "parent_url_id": 12,
+          "url": "http://127.0.0.1:55294/C",
+          "final_url": "http://127.0.0.1:55294/C",
+          "depth": 1,
+          "discovery_order": 2,
+          "status": "FETCHED",
+          "attempt_count": 1,
+          "http_status": 200,
+          "error_code": null
+        },
+        {
+          "id": 15,
+          "parent_url_id": 12,
+          "url": "http://127.0.0.1:55294/B",
+          "final_url": "http://127.0.0.1:55294/B",
+          "depth": 1,
+          "discovery_order": 3,
+          "status": "FETCHED",
+          "attempt_count": 1,
+          "http_status": 200,
+          "error_code": null
+        },
+        {
+          "id": 16,
+          "parent_url_id": 15,
+          "url": "http://127.0.0.1:55294/gone",
+          "final_url": null,
+          "depth": 2,
+          "discovery_order": 4,
+          "status": "FAILED",
+          "attempt_count": 1,
+          "http_status": 404,
+          "error_code": "HTTP_CLIENT_ERROR"
+        },
+        {
+          "id": 17,
+          "parent_url_id": 15,
+          "url": "http://127.0.0.1:55294/E",
+          "final_url": "http://127.0.0.1:55294/E",
+          "depth": 2,
+          "discovery_order": 5,
+          "status": "FETCHED",
+          "attempt_count": 1,
+          "http_status": 200,
+          "error_code": null
+        },
+        {
+          "id": 18,
+          "parent_url_id": 15,
+          "url": "http://127.0.0.1:55294/D",
+          "final_url": "http://127.0.0.1:55294/D",
+          "depth": 2,
+          "discovery_order": 6,
+          "status": "FETCHED",
+          "attempt_count": 1,
+          "http_status": 200,
+          "error_code": null
+        },
+        {
+          "id": 21,
+          "parent_url_id": 14,
+          "url": "http://127.0.0.1:55294/F",
+          "final_url": "http://127.0.0.1:55294/F",
+          "depth": 2,
+          "discovery_order": 7,
+          "status": "FETCHED",
+          "attempt_count": 1,
+          "http_status": 200,
+          "error_code": null
+        }
+      ],
+      "first_request_order": [
+        {
+          "rank": 1,
+          "url_id": 12,
+          "url": "http://127.0.0.1:55294/A"
+        },
+        {
+          "rank": 2,
+          "url_id": 15,
+          "url": "http://127.0.0.1:55294/B"
+        },
+        {
+          "rank": 3,
+          "url_id": 18,
+          "url": "http://127.0.0.1:55294/D"
+        },
+        {
+          "rank": 4,
+          "url_id": 17,
+          "url": "http://127.0.0.1:55294/E"
+        },
+        {
+          "rank": 5,
+          "url_id": 16,
+          "url": "http://127.0.0.1:55294/gone"
+        },
+        {
+          "rank": 6,
+          "url_id": 14,
+          "url": "http://127.0.0.1:55294/C"
+        },
+        {
+          "rank": 7,
+          "url_id": 21,
+          "url": "http://127.0.0.1:55294/F"
+        }
+      ],
+      "fixture_http_log": [
+        {
+          "path": "/robots.txt",
+          "seconds_since_first": 0.0
+        },
+        {
+          "path": "/A",
+          "seconds_since_first": 1.0469999999986612
+        },
+        {
+          "path": "/B",
+          "seconds_since_first": 2.07799999999952
+        },
+        {
+          "path": "/D",
+          "seconds_since_first": 3.0939999999991414
+        },
+        {
+          "path": "/E",
+          "seconds_since_first": 4.109999999998763
+        },
+        {
+          "path": "/gone",
+          "seconds_since_first": 5.140999999999622
+        },
+        {
+          "path": "/C",
+          "seconds_since_first": 6.188000000000102
+        },
+        {
+          "path": "/F",
+          "seconds_since_first": 7.20299999999952
+        }
+      ],
+      "seconds": 7.344,
+      "order_source": "requests",
+      "unknown_visit_count": 0
+    }
+  }
+}

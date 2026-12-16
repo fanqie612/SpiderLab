@@ -1,0 +1,72 @@
+{
+  "bundled_python": "_internal/python311.dll",
+  "custom": {
+    "records": 6,
+    "visits": [
+      "/catalog",
+      "/edition/index-2.html"
+    ],
+    "status": "COMPLETED"
+  },
+  "BFS": {
+    "run": 2,
+    "visits": [
+      "/A",
+      "/B",
+      "/C",
+      "/D",
+      "/E",
+      "/F"
+    ],
+    "articles": 2,
+    "pdf": 1
+  },
+  "DFS": {
+    "run": 3,
+    "visits": [
+      "/A",
+      "/B",
+      "/D",
+      "/E",
+      "/C",
+      "/F"
+    ],
+    "articles": 2,
+    "pdf": 1
+  },
+  "gui_comparison_and_replay": true,
+  "stop": {
+    "status": "STOPPED",
+    "saved": 1
+  },
+  "history_snapshot_preserved": true,
+  "requests": [
+    "/robots.txt",
+    "/catalog",
+    "/robots.txt",
+    "/catalog",
+    "/edition/index-2.html",
+    "/robots.txt",
+    "/A",
+    "/B",
+    "/C",
+    "/D",
+    "/E",
+    "/F",
+    "/robots.txt",
+    "/A",
+    "/B",
+    "/D",
+    "/E",
+    "/C",
+    "/F",
+    "/robots.txt",
+    "/stop-a",
+    "/stop-b"
+  ],
+  "restart": true,
+  "v3_integrity": true,
+  "webengine_helpers_remaining": 0,
+  "v2_backup_and_v3_copy": true,
+  "sha256": "402b8ed5d159c25026ccce0899fbd0f0516fc6e2a5cb3819a394fd8a3907fb22"
+}

@@ -1,0 +1,103 @@
+{
+  "BFS": {
+    "http_paths": [
+      "/robots.txt",
+      "/A",
+      "/B",
+      "/C",
+      "/D",
+      "/E",
+      "/F"
+    ],
+    "visit_paths": [
+      "/A",
+      "/B",
+      "/C",
+      "/D",
+      "/E",
+      "/F"
+    ],
+    "report": {
+      "run_id": 1,
+      "task_id": 1,
+      "status": "COMPLETED",
+      "stats": {
+        "discovered": 6,
+        "attempted": 6,
+        "fetched": 6,
+        "failed": 0,
+        "skipped": 0,
+        "queued": 0,
+        "fetching": 0,
+        "record_rows": 2,
+        "pdf_links": 1
+      },
+      "finish_reason": "QUEUE_EMPTY",
+      "error_message": null,
+      "started_at": "2026-12-16T07:23:45.445Z",
+      "ended_at": "2026-12-16T07:23:51.768Z"
+    },
+    "seconds": 6.323,
+    "root_child_discovery": {
+      "/B": 1,
+      "/C": 2
+    }
+  },
+  "DFS": {
+    "http_paths": [
+      "/robots.txt",
+      "/A",
+      "/B",
+      "/D",
+      "/E",
+      "/C",
+      "/F"
+    ],
+    "visit_paths": [
+      "/A",
+      "/B",
+      "/D",
+      "/E",
+      "/C",
+      "/F"
+    ],
+    "report": {
+      "run_id": 2,
+      "task_id": 2,
+      "status": "COMPLETED",
+      "stats": {
+        "discovered": 6,
+        "attempted": 6,
+        "fetched": 6,
+        "failed": 0,
+        "skipped": 0,
+        "queued": 0,
+        "fetching": 0,
+        "record_rows": 2,
+        "pdf_links": 1
+      },
+      "finish_reason": "QUEUE_EMPTY",
+      "error_message": null,
+      "started_at": "2026-12-16T07:23:51.840Z",
+      "ended_at": "2026-12-16T07:23:58.079Z"
+    },
+    "seconds": 6.239,
+    "root_child_discovery": {
+      "/C": 1,
+      "/B": 2
+    }
+  },
+  "analysis": {
+    "extra_http_requests": 0,
+    "zoom": 120,
+    "replay_step": 3,
+    "replay_path": "/C",
+    "node_details_and_configuration_difference_checked": true
+  },
+  "review": {
+    "visual_field_rows": 3,
+    "data_center_rows": 2,
+    "database_path_copied": true,
+    "dpi": 1.5
+  }
+}

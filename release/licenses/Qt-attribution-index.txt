@@ -1,0 +1,565 @@
+Qt upstream third-party attribution index
+https://doc.qt.io/qt-6/licenses-used-in-qt.html
+
+Apache Tika MimeType Definitions, version dc9885ce44e0b97e9fde6ac6c9da46671a50ba6b | Apache License 2.0
+https://doc.qt.io/qt-6/qtcore-attribution-tika-mimetypes.html
+
+BLAKE2 (reference implementation), version ed1974ea83433eba7b2d95c5dcd9ac33cb847913 | Creative Commons Zero v1.0 Universal or Apache License 2.0
+https://doc.qt.io/qt-6/qtcore-attribution-blake2.html
+
+Data Compression Library (zlib), version 1.4 | zlib License
+https://doc.qt.io/qt-6/qtcore-attribution-zlib.html
+
+Easing Equations by Robert Penner | BSD 3-clause "New" or "Revised" License
+https://doc.qt.io/qt-6/qtcore-attribution-easing.html
+
+Efficient Binary-Decimal and Decimal-Binary Conversion Routines for IEEE Doubles, version 3.4.0 | BSD 3-clause "New" or "Revised" License
+https://doc.qt.io/qt-6/qtcore-attribution-doubleconversion.html
+
+MD4 | Public Domain
+https://doc.qt.io/qt-6/qtcore-attribution-md4.html
+
+MD5 | Public Domain
+https://doc.qt.io/qt-6/qtcore-attribution-md5.html
+
+PCRE2 - Stack-less Just-In-Time Compiler, version 10.49 | BSD 2-clause "Simplified" License
+https://doc.qt.io/qt-6/qtcore-attribution-pcre2-sljit.html
+
+PCRE2, version 10.49 | BSD 3-clause "New" or "Revised" License with PCRE2 binary-like Packages Exception
+https://doc.qt.io/qt-6/qtcore-attribution-pcre2.html
+
+QEventDispatcher on macOS | BSD 3-clause "New" or "Revised" License
+https://doc.qt.io/qt-6/qtcore-attribution-qeventdispatcher-cf.html
+
+Secure Hash Algorithm SHA-1 | Public Domain
+https://doc.qt.io/qt-6/qtcore-attribution-sha1.html
+
+Secure Hash Algorithm SHA-3 - Keccak, version 3.2 | Creative Commons Zero v1.0 Universal
+https://doc.qt.io/qt-6/qtcore-attribution-sha3-keccak.html
+
+Secure Hash Algorithm SHA-3 - brg_endian, version 1.0.0 | BSD 2-clause "Simplified" License
+https://doc.qt.io/qt-6/qtcore-attribution-sha3-endian.html
+
+Secure Hash Algorithms SHA-384 and SHA-512 | BSD 3-clause "New" or "Revised" License
+https://doc.qt.io/qt-6/qtcore-attribution-rfc6234.html
+
+SipHash Algorithm | Creative Commons Zero v1.0 Universal
+https://doc.qt.io/qt-6/qtcore-attribution-siphash.html
+
+TinyCBOR, version 7.1 | MIT License
+https://doc.qt.io/qt-6/qtcore-attribution-tinycbor.html
+
+Unicode Character Database (UCD), version 36 | Unicode License Agreement - Data Files and Software (2016)
+https://doc.qt.io/qt-6/qtcore-attribution-unicode-character-database.html
+
+Unicode Common Locale Data Repository (CLDR), version v48.2 | Unicode License v3
+https://doc.qt.io/qt-6/qtcore-attribution-unicode-cldr.html
+
+forkfd | MIT License
+https://doc.qt.io/qt-6/qtcore-attribution-forkfd.html
+
+tl::expected, version 41d3e1f48d682992a2230b2a715bca38b848b269 | Creative Commons Zero v1.0 Universal
+https://doc.qt.io/qt-6/qtcore-attribution-tlexpected.html
+
+Adobe Glyph List For New Fonts, version 1.7 | BSD 3-Clause "New" or "Revised" License
+https://doc.qt.io/qt-6/qtgui-attribution-aglfn.html
+
+Anti-aliasing rasterizer from FreeType 2 | Freetype Project License or GNU General Public License v2.0 only
+https://doc.qt.io/qt-6/qtgui-attribution-grayraster.html
+
+Cocoa Platform Plugin | BSD 3-clause "New" or "Revised" License
+https://doc.qt.io/qt-6/qtgui-attribution-cocoa-platform-plugin.html
+
+D3D12 Memory Allocator, version v3.1.0 | MIT License
+https://doc.qt.io/qt-6/qtgui-attribution-d3d12memoryallocator.html
+
+DejaVu Fonts, version 2.37 | Bitstream Vera Font License
+https://doc.qt.io/qt-6/qtgui-attribution-dejayvu.html
+
+Emoji Segmenter, version 0.4.0 | Apache License 2.0
+https://doc.qt.io/qt-6/qtgui-attribution-emoji-segmenter.html
+
+Freetype 2 - Bitmap Distribution Format (BDF) support | MIT License
+https://doc.qt.io/qt-6/qtgui-attribution-freetype-bdf.html
+
+Freetype 2 - Portable Compiled Format (PCF) support | MIT License and MIT Open Group variant
+https://doc.qt.io/qt-6/qtgui-attribution-freetype-pcf.html
+
+Freetype 2 - zlib | zlib License
+https://doc.qt.io/qt-6/qtgui-attribution-freetype-zlib.html
+
+Freetype 2, version 2.15.0 | Freetype Project License or GNU General Public License v2.0 only
+https://doc.qt.io/qt-6/qtgui-attribution-freetype.html
+
+HarfBuzz-NG, version 15.1.0 | MIT License
+https://doc.qt.io/qt-6/qtgui-attribution-harfbuzz-ng.html
+
+LibJPEG-turbo, version 3.2.1 | Independent JPEG Group License and BSD 3-Clause "New" or "Revised" License
+https://doc.qt.io/qt-6/qtgui-attribution-libjpeg.html
+
+LibPNG, version 1.6.59 | libpng License and PNG Reference Library version 2
+https://doc.qt.io/qt-6/qtgui-attribution-libpng.html
+
+MD4C, version 0.6.0 | MIT License
+https://doc.qt.io/qt-6/qtgui-attribution-md4c.html
+
+Mipmap generator for D3D12, version 0aa79bad78992da0b6a8279ddb9002c1753cb849 | MIT License
+https://doc.qt.io/qt-6/qtgui-attribution-rhi-miniengine-d3d12-mipmap.html
+
+Native Style for Android | Apache License 2.0
+https://doc.qt.io/qt-6/qtgui-attribution-android-native-style.html
+
+OpenGL ES 2 Headers, version Revision 27673 | MIT License
+https://doc.qt.io/qt-6/qtgui-attribution-opengl-es2-headers.html
+
+OpenGL Headers, version Revision 27684 | MIT License
+https://doc.qt.io/qt-6/qtgui-attribution-opengl-headers.html
+
+Pixman, version 0.17.12 | MIT License
+https://doc.qt.io/qt-6/qtgui-attribution-pixman.html
+
+Smooth Scaling Algorithm | BSD 2-clause "Simplified" License and Imlib2 License
+https://doc.qt.io/qt-6/qtgui-attribution-smooth-scaling-algorithm.html
+
+Vulkan API Registry, version 1.4.308 | Apache License 2.0 or MIT License
+https://doc.qt.io/qt-6/qtgui-attribution-vulkan-xml-spec.html
+
+Vulkan Memory Allocator, version 3.3.0 | MIT License
+https://doc.qt.io/qt-6/qtgui-attribution-vulkanmemoryallocator.html
+
+WebGradients | MIT License
+https://doc.qt.io/qt-6/qtgui-attribution-webgradients.html
+
+Wintab API | LCS-Telegraphics License
+https://doc.qt.io/qt-6/qtgui-attribution-wintab.html
+
+X Server helper | X11 License and Historical Permission Notice and Disclaimer
+https://doc.qt.io/qt-6/qtgui-attribution-xserverhelper.html
+
+XCB-XInput | MIT License
+https://doc.qt.io/qt-6/qtgui-attribution-xcb-xinput.html
+
+sRGB color profile icc file | International Color Consortium License
+https://doc.qt.io/qt-6/qtgui-attribution-icc-srgb-color-profile.html
+
+The Public Suffix List, version 2026-05-14_08-35-31_UTC | Mozilla Public License 2.0
+https://doc.qt.io/qt-6/qtnetwork-attribution-psl-data.html
+
+libpsl - C library to handle the Public Suffix List, version 664f3dc85259ec65e30248a61fa1c45b7b0e4c3f | BSD 3-clause "New" or "Revised" License
+https://doc.qt.io/qt-6/qtnetwork-attribution-libpsl.html
+
+Clip2Tri Polygon Triangulation Library, version commit f62a734d22733814b8a970ed8a68a4d94c24fa5f | MIT License
+https://doc.qt.io/qt-6/qtpositioning-attribution-clip2tri.html
+
+Clipper Polygon Clipping Library, version 6.4.2 | Boost Software License 1.0
+https://doc.qt.io/qt-6/qtpositioning-attribution-clipper.html
+
+Poly2Tri Polygon Triangulation Library, version commit a922022da4c0d3a55b1d6b6d634219caea653053 | BSD 3-clause "New" or "Revised" License
+https://doc.qt.io/qt-6/qtpositioning-attribution-poly2tri.html
+
+@puppeteer/replay | Apache-2.0
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-puppeteer-replay.html
+
+@vscode/web-custom-data | MIT
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-vscode-web-custom-data.html
+
+Abseil | Apache-2.0
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-abseil.html
+
+Acorn, a tiny, fast JavaScript parser written in JavaScript. | MIT
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-acorn-a-tiny-fast-javascript-parser-written-in-javascript.html
+
+Alliance for Open Media Video Codec | BSD-2-Clause
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-alliance-for-open-media-video-codec.html
+
+Almost Native Graphics Layer Engine | BSD
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-almost-native-graphics-layer-engine.html
+
+Android Explicit Synchronization | Apache-2.0
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-android-explicit-synchronization.html
+
+BoringSSL | MIT, BSD-3-Clause, OpenSSL, ISC, SSLeay
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-boringssl.html
+
+Brotli | MIT
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-brotli.html
+
+C++ Signal/Slot Library | Ignorable
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-c-signal-slot-library.html
+
+CRC32C | BSD-3-Clause
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-crc32c.html
+
+CSP Evaluator Core Library, a tool that allows developers to check if a Content Security Policy (CSP) serves as mitigation against XSS attacks | Apache-2.0
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-csp-evaluator-core-library-a-tool-that-allows-developers-to-check-if-a-content-security-policy-csp-serves-as-mitigation-against-xss-attacks.html
+
+Chromium License | BSD
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-chromium-global.html
+
+CityHash | MIT
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-cityhash.html
+
+CodeMirror 5 | MIT
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-codemirror-5.html
+
+CodeMirror 6 | MIT
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-codemirror-6.html
+
+Compact Encoding Detection | Apache-2.0
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-compact-encoding-detection.html
+
+Compact Language Detector v3 | Apache-2.0
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-compact-language-detector-v3.html
+
+Crashpad | Apache-2.0
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-crashpad.html
+
+Dawn | BSD-3-Clause
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-dawn.html
+
+Devtools-Frontend | BSD-3-Clause
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-devtools-frontend.html
+
+Emoji Segmenter | Apache-2.0
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-emoji-segmenter.html
+
+Expat XML Parser | MIT
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-expat-xml-parser.html
+
+FP16 | MIT
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-fp16.html
+
+Fiat-Crypto: Synthesizing Correct-by-Construction Code for Cryptographic Primitives | Apache-2.0
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-fiat-crypto-synthesizing-correct-by-construction-code-for-cryptographic-primitives.html
+
+FlatBuffers | Apache-2.0
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-flatbuffers.html
+
+General Purpose FFT (Fast Fourier/Cosine/Sine Transform) Package | LicenseRef-takuya-ooura
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-general-purpose-fft-fast-fourier-cosine-sine-transform-package.html
+
+Google Double Conversion | BSD-3-Clause
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-google-double-conversion.html
+
+Headers for the Windows 10 WebAuthn API (webauthn.dll) | MIT
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-headers-for-the-windows-10-webauthn-api-webauthn-dll.html
+
+Highway: C++ library for SIMD | Apache-2.0
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-highway-c-library-for-simd.html
+
+Implementation of WebDriver BiDi standard | Apache-2.0
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-implementation-of-webdriver-bidi-standard.html
+
+In line A-law and u-law conversion routines | Custom license
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-in-line-a-law-and-u-law-conversion-routines.html
+
+Ink | Apache-2.0
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-ink.html
+
+Ink Stroke Modeler | Apache-2.0
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-ink-stroke-modeler.html
+
+LZMA SDK | LZMA-SDK-9.22
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-lzma-sdk.html
+
+LevelDB: A Fast Persistent Key-Value Store | BSD-3-Clause
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-leveldb-a-fast-persistent-key-value-store.html
+
+Libtess2 | SGI-B-2.0
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-libtess2.html
+
+Lighthouse | Apache License 2.0
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-lighthouse.html
+
+Lighthouse i18n.js | Apache-2.0
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-lighthouse-i18n-js.html
+
+Lit | BSD-3-Clause
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-lit.html
+
+Marked | BSD-3-Clause, MIT
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-marked.html
+
+Material color utilities | Apache-2.0
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-material-color-utilities.html
+
+Metrics Protos | BSD-3-Clause
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-metrics-protos.html
+
+NVidia Control X Extension Library | MIT
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-nvidia-control-x-extension-library.html
+
+OTS (OpenType Sanitizer) | BSD-3-Clause
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-ots-opentype-sanitizer.html
+
+One Euro Filter | BSD-3-Clause
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-one-euro-filter.html
+
+PDFium | BSD
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-pdfium.html
+
+PFFFT: a pretty fast FFT. | Pffft
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-pffft-a-pretty-fast-fft.html
+
+Paul Hsieh&#x27;s SuperFastHash | BSD-3-Clause
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-paul-hsieh-x27-s-superfasthash.html
+
+Perfetto | Blessing, BSD-3-Clause, Apache-2.0
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-perfetto.html
+
+Polymer | BSD-3-Clause
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-polymer.html
+
+Private Join and Compute subset | Apache-2.0
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-private-join-and-compute-subset.html
+
+Protocol Buffers | BSD-3-Clause
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-protocol-buffers.html
+
+Protocol Buffers (javascript) | BSD-3-Clause
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-protocol-buffers-javascript.html
+
+Puppeteer Core | Apache-2.0
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-puppeteer-core.html
+
+QUICHE | BSD-3-Clause
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-quiche.html
+
+Recurrent neural network for audio noise reduction | BSD-3-Clause
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-recurrent-neural-network-for-audio-noise-reduction.html
+
+SPIR-V Headers | Apache-2.0
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-spir-v-headers.html
+
+SPIR-V Tools | Apache-2.0
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-spir-v-tools.html
+
+Search Engines resources | BSD-3-Clause
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-search-engines-resources.html
+
+Selenium Atoms | Apache-2.0
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-selenium-atoms.html
+
+Sizzle | MIT
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-sizzle.html
+
+Snappy: A fast compressor/decompressor | BSD-3-Clause, CC-BY-4.0, MIT, CC-BY-3.0
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-snappy-a-fast-compressor-decompressor.html
+
+Speech Dispatcher | LGPL-2.1
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-speech-dispatcher.html
+
+The Chromium Project | BSD 3-clause "New" or "Revised" License
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-the-chromium-project.html
+
+The Diff Match and Patch libraries offer robust algorithms to perform the operations required for synchronizing plain text. | Apache-2.0
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-the-diff-match-and-patch-libraries-offer-robust-algorithms-to-perform-the-operations-required-for-synchronizing-plain-text.html
+
+The ITU G.722 codec, encode and decode part. | Custom license
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-the-itu-g-722-codec-encode-and-decode-part.html
+
+URI Template Parser | Apache-2.0
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-uri-template-parser.html
+
+URL Pattern Library | MIT
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-url-pattern-library.html
+
+V8 fork of fdlibm | SunPro
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-v8-fork-of-fdlibm.html
+
+Volk Meta loader for Vulkan API | MIT
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-volk-meta-loader-for-vulkan-api.html
+
+Vulkan API headers | Apache-2.0
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-vulkan-api-headers.html
+
+Vulkan Loader Components | Apache-2.0
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-vulkan-loader-components.html
+
+VulkanMemoryAllocator | MIT
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-vulkanmemoryallocator.html
+
+Wasmparser | Apache-2.0
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-wasmparser.html
+
+Web Vitals | Apache-2.0
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-web-vitals.html
+
+WebKit | BSD and LGPL v2 and LGPL v2.1
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-webkit.html
+
+WebM container parser and writer. | BSD-3-Clause
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-webm-container-parser-and-writer.html
+
+WebP image encoder/decoder | BSD-3-Clause
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-webp-image-encoder-decoder.html
+
+WebRTC | BSD
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-webrtc.html
+
+Wicked Good XPath | MIT
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-wicked-good-xpath.html
+
+Wuffs (Wrangling Untrusted File Formats Safely) | Apache-2.0
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-wuffs-wrangling-untrusted-file-formats-safely.html
+
+Zstandard | BSD-3-Clause
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-zstandard.html
+
+cpuinfo | BSD-2-Clause
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-cpuinfo.html
+
+d3 | ISC
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-d3.html
+
+dav1d is an AV1 decoder :) | BSD-2-Clause
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-dav1d-is-an-av1-decoder.html
+
+dragonbox | BSL-1.0
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-dragonbox.html
+
+fast_float | MIT
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-fast-float.html
+
+ffmpeg | LGPL 2.1
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-ffmpeg.html
+
+fft | Custom license
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-fft.html
+
+flac | BSD
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-flac.html
+
+fontconfig | Public-domain-md5, MIT-Modern-Variant, HPND-sell-variant, MIT
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-fontconfig.html
+
+google-glog&#x27;s symbolization library | BSD-3-Clause
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-google-glog-x27-s-symbolization-library.html
+
+harfbuzz | MIT-Modern-Variant
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-harfbuzz.html
+
+hunspell | MPL-1.1
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-hunspell.html
+
+icu | MIT
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-icu.html
+
+inspector protocol | BSD-3-Clause
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-inspector-protocol.html
+
+intl-messageformat | BSD-3-Clause
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-intl-messageformat.html
+
+ipcz | BSD
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-ipcz.html
+
+json5 | MIT
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-json5.html
+
+jsoncpp | JsonCPP
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-jsoncpp.html
+
+legacy-javascript | Apache
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-legacy-javascript.html
+
+libaddressinput | Apache-2.0
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-libaddressinput.html
+
+libavif - Library for encoding and decoding .avif files | BSD-2-Clause, MIT
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-libavif-library-for-encoding-and-decoding-avif-files.html
+
+libgav1 | Apache-2.0
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-libgav1.html
+
+libpng | Libpng-2.0, Libpng
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-libpng.html
+
+libsrtp | 3-clause BSD
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-libsrtp.html
+
+libvpx | BSD-3-Clause
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-libvpx.html
+
+libxml | MIT
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-libxml.html
+
+libxslt | X11
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-libxslt.html
+
+libyuv | BSD-3-Clause
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-libyuv.html
+
+minigbm | BSD-3-Clause
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-minigbm.html
+
+mitt | MIT
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-mitt.html
+
+modp base64 decoder | BSD-3-Clause
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-modp-base64-decoder.html
+
+opus | Opus-Patent-BSD-3-Clause
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-opus.html
+
+rapidhash | BSD-2-Clause
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-rapidhash.html
+
+re2 - an efficient, principled regular expression library | BSD-3-Clause
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-re2-an-efficient-principled-regular-expression-library.html
+
+simdutf unicode transcoder | MIT
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-simdutf-unicode-transcoder.html
+
+source-map-scopes-codec | BSD-3-Clause
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-source-map-scopes-codec.html
+
+spl sqrt floor | SPL-SQRT-FLOOR
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-spl-sqrt-floor.html
+
+sqlite | Blessing
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-sqlite.html
+
+third-party-web | MIT
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-third-party-web.html
+
+woff2 | MIT
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-woff2.html
+
+xdg-user-dirs | MIT
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-xdg-user-dirs.html
+
+zlib | Zlib
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-zlib.html
+
+zod | MIT
+https://doc.qt.io/qtwebengine/qtwebengine-3rdparty-zod.html
+
+Qt WebEngine Chromium global notice
+// Copyright 2015 The Chromium Authors
+//
+// Redistribution and use in source and binary forms, with or without
+// modification, are permitted provided that the following conditions are
+// met:
+//
+//    * Redistributions of source code must retain the above copyright
+// notice, this list of conditions and the following disclaimer.
+//    * Redistributions in binary form must reproduce the above
+// copyright notice, this list of conditions and the following disclaimer
+// in the documentation and/or other materials provided with the
+// distribution.
+//    * Neither the name of Google LLC nor the names of its
+// contributors may be used to endorse or promote products derived from
+// this software without specific prior written permission.
+//
+// THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+// "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+// LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+// A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+// OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+// SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+// LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+// DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+// THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+// (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+// OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.

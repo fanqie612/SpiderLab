@@ -1,0 +1,30 @@
+SpiderLab 1.5.0 · Third-party notices
+
+Qt for Python / PySide6 and Shiboken 6.12.1, and the PySide6-WebEngine 6.12.1.140 wheel.
+The wheel metadata lists LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only.
+This distribution uses the LGPL option for the Qt components. The shared
+libraries and Python extension modules are shipped separately from the program.
+For inspection, modification and replacement, retain the directory layout and use ABI-compatible builds.
+The Chromium portion has separate component licenses. Runtime Chromium version: 140.0.7339.264.
+
+Qt and Qt for Python corresponding source archives:
+https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/
+https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.12.1-src/pyside-setup-everywhere-src-6.12.1.tar.xz
+Qt WebEngine licensing and Chromium sources and notices:
+https://doc.qt.io/qt-6/qtwebengine-licensing.html
+https://doc.qt.io/qt-6/qtwebengine-3rdparty-chromium-global.html
+https://doc.qt.io/qt-6/licenses-used-in-qt.html
+Qt WebEngine 6.140.0 corresponding source:
+https://download.qt.io/archive/qtwebengine/6.140/6.140.0/qtwebengine-everywhere-src-6.140.0.tar.xz
+The local Qt attribution index links to component notices. The installed Qt
+wheels' runtime SPDX JSON files are preserved in their respective subdirectories.
+
+CPython 3.11.9 license and third-party notices are in Python-LICENSE.txt.
+https://www.python.org/downloads/release/python-3119/
+OpenSSL 3.0.13 is included with CPython; see OpenSSL-3.0.13.txt.
+https://github.com/openssl/openssl/tree/openssl-3.0.13
+SQLite 3.45.1 is in the public domain. https://sqlite.org/copyright.html
+Microsoft redistributable runtime files retain their vendor notices.
+https://learn.microsoft.com/en-us/cpp/windows/redistributing-visual-cpp-files
+The PyInstaller license with the bootloader exception and the Python
+dependency notices are preserved under their distribution names.

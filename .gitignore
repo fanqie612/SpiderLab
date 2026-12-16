@@ -1,0 +1,26 @@
+.venv/
+.runtime/
+__pycache__/
+*.py[cod]
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Local data exports and Windows packaging output
+/*.csv
+/build/
+/dist/
+SpiderLab-*-windows-*/
+SpiderLab-*-windows-*.zip
+*.zip.sha256
+
+# Local credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pfx
+*.p12
